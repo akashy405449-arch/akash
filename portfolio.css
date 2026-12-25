@@ -129,3 +129,12 @@ footer {
     color: #fff;
     margin-top: 40px;
 }
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .card {
+        width: 100%;
+    }
+}
