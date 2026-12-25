@@ -78,3 +78,18 @@ body {
     border-radius: 20px;
     font-size: 0.9rem;
 }
+.skills {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.skills span {
+    background: #e0f7fa;
+    color: #006064;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
