@@ -53,3 +53,13 @@ body {
 .btn:hover {
     background: #0097a7;
 }
+.section {
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+}
